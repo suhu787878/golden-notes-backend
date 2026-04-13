@@ -3,6 +3,6 @@ uvicorn
 sqlalchemy
 pydantic
 openpyxl
-pandas
 python-multipart
 aiofiles
+pandas==2.0.3
